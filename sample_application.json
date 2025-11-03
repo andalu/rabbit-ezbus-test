@@ -1,0 +1,11 @@
+{
+  "Id": "9bfa5a6f-3c7c-4e5f-a2ce-7419a8b6c11d",
+  "SessionId": 1024,
+  "Number": "A-2025-00123",
+  "CustomerId": "0026",
+  "ApplicantName": "Anna Svensson",
+  "FormFields": [
+    { "Name": "surgery_date", "Value": "2025-11-03" },
+    { "Name": "surgery_type", "Value": "Knee Replacement" }
+  ]
+}
